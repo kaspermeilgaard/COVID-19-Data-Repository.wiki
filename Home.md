@@ -1,11 +1,19 @@
 # COVID-19-Data-Repository Wiki
 
+A curated list of datasets on COVID-19. Currently we're distinguishing between sources, aggregators & documents.
+
+Furthermore the repository contains importer scripts to automatically update the datasets in the repository on a regular basis.
+
 ## Contents
 
-Categorisation COVID-19
+Currently we have:
+- General statistics by country / region on infections, severity of infections, number of deaths for the following countries:
+  - Italy
+  - Iran
+  - South Korea
+  - Netherlands
 
-- By country
-- General statistics on infections, severity of infections, number of deaths,..
+Additionally we're looking for: 
 - Supplies per country per region & current capacity
     - ICU beds
     - Ventilators
